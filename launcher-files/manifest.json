@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "baseUrl": "https://raw.githubusercontent.com/ak6574825-prog/smpp2/main/launcher-files",
+  "files": [
+    {
+      "dest": "config/server.json",
+      "path": "config/server.json"
+    },
+    {
+      "dest": "config/launcher.json",
+      "path": "config/launcher.json"
+    }
+  ]
+}
